@@ -21,8 +21,6 @@ Resource information is central. A useful connection should help a team investig
 
 **Success means useful evidence changes what teams do.** Examples include investigating reuse instead of starting from scratch, resolving a dependency with another agency, clarifying a resource option, or adjusting execution in response to new evidence. Briefs, visualizations, and introductions support those outcomes. The project must test whether better information leads to better coordination and follow-through; improved national outcomes cannot be assumed from product use alone. Throughout, users must be able to distinguish source facts from interpretation, and responsible officials retain decision authority and accountability.
 
-This strategy supersedes Product Strategy 1.0. It describes product direction; proposed capabilities are not claims of delivery.
-
 ## 1. The diagnosis and theory of impact
 
 The strategic problem is a mismatch between the scope of national priorities and the boundaries through which government organizes its work. Federal strategy teams must connect leadership intent, program expertise, resources, and evidence distributed across agencies and professions. A team can understand its own portfolio deeply while lacking the wider context needed to recognize interdependencies or mobilize complementary work.
