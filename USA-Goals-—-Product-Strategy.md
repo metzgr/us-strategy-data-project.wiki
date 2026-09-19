@@ -17,8 +17,6 @@ Resource information is central. A useful connection should help a team investig
 
 **The research points to five immediate needs:** sift through information efficiently; discover connections that would otherwise depend on luck; share clear visual explanations with colleagues; reach the right counterparts; and inspect the original source before relying on a finding. These themes shape the experience: searchable, explainable connections that people can verify, carry into their existing work, and discuss with someone able to act.
 
-**The first product bet is a shared view of a real execution question.** Start with a selected priority and connect the relevant commitments, initiatives, resource options, and progress evidence. Help participating teams identify a useful next step, involve the right contributors, and follow through. The existing corpus, source-linked plan profiles, measures, and Connections provide a starting point; broader resource discovery and coordination workflows remain capabilities to test and develop. APEX supplies the underlying data foundation.
-
 **Success means useful evidence changes what teams do.** Examples include investigating reuse instead of starting from scratch, resolving a dependency with another agency, clarifying a resource option, or adjusting execution in response to new evidence. Briefs, visualizations, and introductions support those outcomes. The project must test whether better information leads to better coordination and follow-through; improved national outcomes cannot be assumed from product use alone. Throughout, users must be able to distinguish source facts from interpretation, and responsible officials retain decision authority and accountability.
 
 ## 1. The diagnosis and theory of impact
