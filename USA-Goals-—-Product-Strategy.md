@@ -23,7 +23,7 @@ Resource information is central. A useful connection should help a team investig
 
 The strategic problem is a mismatch between the scope of national priorities and the boundaries through which government organizes its work. Federal strategy teams must connect leadership intent, program expertise, resources, and evidence distributed across agencies and professions. A team can understand its own portfolio deeply while lacking the wider context needed to recognize interdependencies or mobilize complementary work.
 
-The product ambition is **a shared intelligence layer for strategy execution**. APEX provides the structured, traceable data foundation; USA Goals makes it usable for understanding the landscape, assessing options, tracking progress, and aligning contributors.
+The product ambition is **a shared intelligence layer for strategy execution**. Agency Performance Extractor (APEX) provides the structured, traceable data foundation; USA Goals makes it usable for understanding the landscape, assessing options, tracking progress, and aligning contributors.
 
 ### What U.S. strategy data contains
 
